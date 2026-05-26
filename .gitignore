@@ -1,0 +1,12 @@
+.idea/
+out/
+*.iml
+
+logs/
+*.log
+
+investments.db
+investments_v2.db
+
+*.class
+target/
